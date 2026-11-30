@@ -1,6 +1,6 @@
 # Progress and review record
 
-Updated 29 November 2026. The requested blueprint and a full first draft of the monograph are complete in this folder. The draft is **304 pages**, with all nineteen chapters, eleven figures, a notation index and 44 cited references. It is a working mathematical exposition of the supplied construction and still merits expert review; the writing and focused dependency audits are not independent certification of the underlying existence claim.
+Updated 30 November 2026. The requested blueprint and a full first draft of the monograph are complete in this folder. The draft is **310 pages**, with all nineteen chapters, the generalized free-field example in Appendix A, eleven figures, a notation index and 45 cited references. It is a working mathematical exposition of the supplied construction and still merits expert review; the writing and focused dependency audits are not independent certification of the underlying existence claim.
 
 ## Delivered files
 
@@ -21,7 +21,7 @@ Chapter19 assembles the construction and states the trace law separately to show
 
 ## Verification
 
-The master and its inputs comprise 50 TeX files. All chapter fragments are included, all explicit cross-references resolve, and all labels are unique. The PDF builds with all citations resolved and no overfull boxes. At first-draft delivery the PDF was rendered and inspected, including every newly written or changed region; unchanged regions were covered by the earlier recorded checkpoints. The final layout removes the nearly empty closing page of Chapter18.
+The master and its inputs comprise 51 TeX files. All chapter fragments are included, all explicit cross-references resolve, and all labels are unique. The PDF builds with all citations resolved and no overfull boxes. At first-draft delivery the PDF was rendered and inspected, including every newly written or changed region; unchanged regions were covered by the earlier recorded checkpoints. The final layout removes the nearly empty closing page of Chapter18.
 
 The terminology revision covers all nineteen chapters, the reading guide and the notation index. The revised PDF builds without warnings. Selected pages, including the contents and revised section headings, were rendered and inspected.
 

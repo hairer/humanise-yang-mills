@@ -1,18 +1,18 @@
 {
-  "pages": 304,
-  "cited_references": 44,
-  "pdf_sha256": "806fcaeb24b89b6564825aabc3a4fbcc16c7d7efe3bd789cd8b733e33c0d94cf",
+  "pages": 310,
+  "cited_references": 45,
+  "pdf_sha256": "4ed763c910ba4e463c7cfda26271632fc647a9cc6ef5faa41ed8914fecabb431",
   "sources": {
-    "monograph.tex": "56c5de17c038db0e264bd3ca8bfa66be6d09cd41b3ba4a8cf0b9663ba30c9ea4",
+    "monograph.tex": "48ffa0983edc1cc8e7a91f03c2851a662188e76d36fdd7dc5972d9aff78fb488",
     "preamble.tex": "f7209a56016068a42eac177da8bc2509b0dcee939083d2e24214f5633837e393",
-    "reading-guide.tex": "9632b54713aa65e36590ba9fd3d65f92a9c78763a9714958fed1a408eb8d412b",
+    "reading-guide.tex": "4fc367854242e9ad1dc9984eae0436698ecac0a38c8095a8b148758738eebcef",
     "notation-index.tex": "03ad51228506eb16bba361a36392cae6cca6c0dfe3ac538592a55ef19211b834",
-    "references.bib": "faeab904eb95dd7df90da8e5a73946417af5ff23ca48a258060f33610ff515e0",
+    "references.bib": "59db87e0e9c3ba5117f7c31fbbf47ac62b0cf381c81066f499ba4677c121dd48",
     "chapters/01-lattice.tex": "761a9f6b080fea03d14fbd4516cfae0da5bece492f37f19baf11dd07c201df0b",
     "chapters/02-equation-section.tex": "65802632b2863400c9f0c2462aca576ca3679178debffafdd771dac0ee8b6578",
     "chapters/02-observables.tex": "ae5bc92995d98b9d9632cee96bb9aaed382e87798ac444fdf9c90189b1966d30",
     "chapters/03-maxwell.tex": "64afceac13cf1201c936984cad56aac744e96620d87b8ffc3ad3c99ed4e63bbf",
-    "chapters/04-blocking.tex": "bc2271a13c24e409a686c3cb4b96383a6c1235f12621fb928622a1a880726804",
+    "chapters/04-blocking.tex": "d50f3c5273751de64af0c2c986ed43236559711974c57f903d392f3c12b37a13",
     "chapters/05-gaussian.tex": "6767a5362fa6987df89b1c157ff85f4ae03bb9cc5b6bdc214cfde24a78c5f8b4",
     "chapters/06-large-fields.tex": "20b0fac1f22260ad5a69ad86dcb8ff1ab34f09de7ddbe6ead4a4aacf4026a48f",
     "chapters/07-matching.tex": "19c82690eb776057f91f1818a4a2cfb8cbfe5cf075a80e4b48c9d759630edc48",
@@ -35,14 +35,14 @@
     "chapters/16-reconstruction.tex": "45ff5eabdaa071c689e6175fa2cb11161143e90efdaa2355a7d9834d3f87214f",
     "chapters/17-current-contraction.tex": "fc82b0a62712d7df5207dadaf9f4a8c206bfd01da80475ab9887f072076b47cf",
     "chapters/17-marked-trace-rates.tex": "6eb01f3193621aa429609c38bd3aac32cd2ce88b7b43d3e5efdb0c4c17c6df2c",
-    "chapters/17-trace-law.tex": "2aabe77c3a24b3412e79ae9712bbe0b2d88823df2f3cbce177d36fa1a18f71e5",
+    "chapters/17-trace-law.tex": "4671ea7ed8fdfea0665d0d359b5be2a4f22ae424ccf724918423644f2b419e0c",
     "chapters/17-trace-transfer.tex": "d46ade3119409dfe6b71edadfb1615e8380df6d3f92e228607c1dea7345a8b3c",
     "chapters/17-variable-windows.tex": "f126a7c4dca77dd83ae3037da72c62b6d4c2ab579d459513861a61a27f842394",
     "chapters/18-graded-quotient.tex": "ff88b9ecaebdc61967a572c855588ba1c0ea812d5e8f306e05133c28ef36b834",
     "chapters/18-lattice-products.tex": "6f112bca2099a336934c8e1fa9fdd26d6a213dee56f9a4b2de31dba8d97d40cb",
     "chapters/18-operator-products.tex": "4154fba7da81bbf8cd3427e22f36aeed86828260919ca11db60f88f85921eb1b",
     "chapters/18-raw-replacement.tex": "19c3c8a20dac279760a952bdf80a9eff6823a7f4bb6d49b22ff50f7e6295f84c",
-    "chapters/19-assembly.tex": "4c2ccffb27a674dda29ce56202f5ed92db70b67a0b06cdab4b60aa63ce7c9cd5",
+    "chapters/19-assembly.tex": "d75419057c0ae7aa3d766cb76ddc311e3e3ed27f0c9768ff4323de5b4ee3e549",
     "main-theorem.tex": "4cb94fb8a4c7861946e35d206da2ec9053b279fd3748edba33dae5dfa067dff0",
     "figures/block-paths.tex": "ffc8c73cee9583e4179b6ed4bce902b994a9348d3fad53e2637e544d85c117de",
     "figures/chessboard.tex": "5fd339825dd34becb2371eb8b69d92408a4b4147d6e9cab85c9c29e243e8dee2",
@@ -55,7 +55,8 @@
     "figures/radius-windows.tex": "4074774583a1d0a24ba763cde8cc40215c84475a6afec773631799d7434a8f50",
     "figures/transported-curvatures.tex": "e0bdd23410ab04a4f99b7fcebaed52680359c3174dc149a20b012053f9efb5a8",
     "figures/ward-shell.tex": "f15c44005db75ae93c1629899787bdc71615006a1c22b918d98ba4bbbf88d1e2",
-    "margincomment.sty": "8daa3f93c547e4843ab6bb4e721593eeff89d21bc0f2c181628cb055ab912555"
+    "margincomment.sty": "8daa3f93c547e4843ab6bb4e721593eeff89d21bc0f2c181628cb055ab912555",
+    "chapters/appendix-generalized-free-field.tex": "79c60aa5b2ea43fb9afaa04470a872148342b616efb77aa779bf11f10729616d"
   },
-  "review": "Checked all explicit cross-references, verified that all 25 PDF links to Assumption 9.3 land at its heading on page 116, and inspected the shortened Chapter 4 running header."
+  "review": "Checked all explicit cross-references. Inspected the closing paragraph of the Reading Guide, the Chapter 4 margin note and Appendix A. Verified the PDF links from the guide and from the remarks in Chapters 17 and 19 to the appendix, the theorem and the example."
 }
