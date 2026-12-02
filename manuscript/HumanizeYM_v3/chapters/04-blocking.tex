@@ -527,6 +527,35 @@ bound $(2j+15)^4=O(j^4)$.
 \section{The regularity condition and the representation of the density}
 \label{ch04:density-coordinates}
 
+After a blocking step, we seek a representation of the density at scale
+$m$ in the form \eqref{ch04:effective-density}. For a link field $U$ on
+$\Lambda=\Lambda_{R_pD_m}$, the formula reads
+\[
+\begin{aligned}
+ \operatorname{dens}(\rho)(U)
+   &=e^{-V_\rho(U)}\sum_{\mathfrak a\in\mathfrak F_m(U)}
+                           \prod_{i\in\mathfrak a} K_i^{\rm lf}(U),\\
+ V_\rho(U)&=P^{\rm path}_{N,m}(\beta,U)
+                +\sum_i h_{X_i}(U)E_i^{\rm reg}(U)-v_{\rm sc}|\Lambda|.
+\end{aligned}
+\]
+The first factor contains the prescribed leading action $P^{\rm path}_{N,m}$
+of Section~\ref{ch04:leading-action}. The representation data $\rho$ specify
+a family of localized terms $(X_i,o_i,E_i^{\rm reg})$. The sum in $V_\rho$
+runs over this family. The domain $X_i$ and base point $o_i\in X_i$ are
+fixed before $U$ is evaluated. The term $E_i^{\rm reg}(U)$ contributes
+when the field is small on $X_i$, that is, when $h_{X_i}(U)=1$.
+The scalar term multiplies the unnormalized density by
+$e^{v_{\rm sc}|\Lambda|}$, a factor that cancels
+in normalized expectations.
+
+The second factor accounts for the large-field sites of $U$. Each family
+$\mathfrak a\in\mathfrak F_m(U)$ covers those sites exactly, and its weight
+is the product of the values $K_i^{\rm lf}(U)$ of its activities. The
+threshold below determines which sites are large-field. Definition~\ref{ch04:activities}
+specifies the two kinds of corrections, and Section~\ref{ch04:density-norms}
+gives the covering rule and the bounds that make both sums converge.
+
 The threshold used to distinguish small from large fields must remain fixed
 while the inverse coupling $\beta$ is varied for tuning. To express that distinction,
 let $\bar\beta>1$ and use the reference values
@@ -545,7 +574,7 @@ The reference value and threshold are not recomputed when that coupling
 changes. Their eventual compatibility with the schedule of Chapter~\ref{ch10:trajectory} is a later
 choice.
 
-At the present scale write $\Lambda=\Lambda_{R_pD_m}$, and let
+Let
 $\operatorname{Bad}_m(U)$, the \emph{large-field set} of $U$, be the sites incident to at least one plaquette
 with $\|U_\square-1\|_G>t_m$. The configuration $U$ satisfies the \emph{regularity condition} on a set $X$, which is then called a small-field region, if
 $X\cap\operatorname{Bad}_m(U)=\varnothing$; write the indicator of this condition as $h_X(U)$.
@@ -557,13 +586,15 @@ We keep two kinds of local corrections: the localized terms, whose sum is the \e
 \begin{definition}[Localized terms and large-field activities]
 \label{ch04:activities}
 A \emph{localized term} of the regular part of the action consists of a \emph{localization domain} $X_i$, a base point $o_i\in X_i$,
-and a real Borel gauge-invariant function $E_i^{\rm reg}$ local on $X_i$.
-It vanishes at the flat configuration and has the required number of
+and a real Borel gauge-invariant function $E_i^{\rm reg}$ of the links
+with both endpoints in $X_i$ (Definition~\ref{ch01:locality}).
+It vanishes at the configuration with every link equal to the identity and has the required number of
 ordered left derivatives on configurations satisfying the regularity condition on $X_i$.
 
 A \emph{large-field activity} has an \emph{exclusion support} $Y_i$, a nonempty \emph{prescribed large-field
-set} $I_i^{\rm bad}\subset Y_i$, and an additional Borel gauge-invariant
-condition, an event $\mathcal E_i^{\rm extra}$. Its real Borel value
+set} $I_i^{\rm bad}\subseteq Y_i$, and an additional Borel gauge-invariant
+event $\mathcal E_i^{\rm extra}$. This event is the whole configuration
+space when the label imposes no further condition. The real Borel gauge-invariant coefficient
 $K_i^{\rm lf}$ depends on links internal to $Y_i$ and on the indicators of
 large-field sites in $Y_i$, and vanishes outside
 \begin{equation}
@@ -573,6 +604,14 @@ large-field sites in $Y_i$, and vanishes outside
 \end{equation}
 The additional condition reads the same links and large-field indicators.
 \end{definition}
+For a fixed activity label $i$, the set $I_i^{\rm bad}$ is part of the
+representation. The field supplies the set $\operatorname{Bad}_m(U)\cap Y_i$
+to compare with it. On the event \eqref{ch04:eligibility}, the coefficient
+$K_i^{\rm lf}(U)$ may still vanish. At Wilson initialization, for example,
+a component $I$ with the prescribed large-field pattern carries the weight
+$e^{-\beta d_I(U)}$, where $d_I(U)$ is the residual plaquette energy assigned
+to that component (Section~\ref{ch09:wilson}).
+
 The names localized term, localization domain and regular part of the action are Ba\l{}aban's~\cite{Balaban1987RG,Balaban1988Expansions}. His localized terms are analytic, one for each connected localization domain, and bounded term by term; those used here are real Borel functions with finitely many derivatives, have a base point and an arbitrary localization domain, and are summed in a weighted $\ell^1$ norm. The word regular has two technical uses, as in his papers: the regular part of the action, and the regularity condition. Ba\l{}aban uses the word activity for the activities of a polymer expansion~\cite{Balaban1988Cluster}; its use for the large-field terms is particular to this book. Neither a localized term nor a large-field activity is assumed nonnegative. Both may be indexed by a
 countable set; their summability will be part of the norm conditions.
 
@@ -590,10 +629,10 @@ independence.
 \section{The prescribed leading action}
 \label{ch04:leading-action}
 
-The running coupling is a component of the representation relative to a prescribed leading
-action. Its construction will come from Gaussian integration and local
-matching; here we specify the form of that component without claiming
-the estimates needed to select it.
+We now specify the leading action $P^{\rm path}_{N,m}(\beta,U)$ in
+$V_\rho$. It assigns a cost to each plaquette and includes interactions
+among curvatures transported to a common site. Gaussian integration and
+local matching will determine the running coupling relative to this action.
 
 At scale $m$, fix constants $c_{\rm dir},c_{\rm lin},R^{\rm rel}>0$ with
 $16c_{\rm lin}<c_{\rm dir}$. Define
@@ -617,17 +656,20 @@ $t_m e^{\operatorname{dist}(x,y)/R^{\rm rel}}\ge2$ automatic. Any claim of
 locality must include the plaquettes of the remaining conditions in its dependence
 set.
 
-For each orientation $\mathfrak p=(\mu,\nu)$, fix a summable linear
-combination of transported curvatures,
+For each output orientation $\mathfrak p=(\mu,\nu)$, fix an absolutely
+summable family of coefficients $r_{\mathfrak p i}$. At a site $x$, the
+index $i$ labels an oriented plaquette $\square$ and a contour $\gamma$
+from $x$ to its base. As in \eqref{ch02:transported-curvature}, write
+$\mathcal F_{\mathfrak p i}(U,x)=U_\gamma F_\square(U)U_\gamma^{-1}$
+for its curvature transported to $x$. We then define
 \[
  \mathcal L^{\rm path}_{\mathfrak p}(U,x)
       =\sum_i r_{\mathfrak p i}\mathcal F_{\mathfrak p i}(U,x).
 \]
-Each $\mathcal F_{\mathfrak p i}$ is a plaquette curvature transported to
-$x$, as in \eqref{ch02:transported-curvature}. Also specify local real
-invariant multilinear expressions $A_i^{(q)}(U,x)$, $q=2,3,4$, in such
-curvatures, each multiplied by the indicator of the regularity condition on its declared
-support. The support of the expression contains the contours, plaquettes and base point; this
+For $q=2,3,4$, also specify local real invariant multilinear expressions
+$A_i^{(q)}(U,x)$ in $q$ transported curvatures. Each includes the indicator
+of the regularity condition on its declared support. The support of the
+expression contains the contours, plaquettes and base point; this
 indicator may read additional adjacent plaquettes. Assume the coefficient sums
 converge absolutely at the fixed finite volume. Set
 \begin{align}
@@ -643,7 +685,10 @@ converge absolutely at the fixed finite volume. Set
  &=\frac1{|H_4|}\sum_{h\in H_4}P^{\rm raw}_{N,m}(\beta,h^*U).
  \label{ch04:path-action}
 \end{align}
-The coefficients are held fixed as $\beta$ varies. Thus this action is
+The coefficients are held fixed as $\beta$ varies. The clipped cost, the
+squared path term, and the cubic and quartic terms enter with a factor
+$\beta$. The quadratic family $A_i^{(2)}$ is the loop term, independent
+of $\beta$ (Section~\ref{ch07:completion}). Thus this action is
 affine in $\beta$. Its ultimate normalization requires the quadratic
 coefficient in the $\beta$-dependent part to be the curvature square,
 and no such coefficient in the $\beta$-independent quadratic term $\sum_{x,i}A_i^{(2)}(U,x)$. Those are
@@ -660,14 +705,12 @@ does not differentiate the threshold or its indicator.
 \section{Representations by disjoint covering families, and their norms}
 \label{ch04:density-norms}
 
-Recall that $Y_i$ is an exclusion support and $I_i^{\rm bad}$ its prescribed large-field
-set, as in Definition~\ref{ch04:activities}. Let
-$\mathfrak F_m(U)$ be the finite subsets $\mathfrak a$ of large-field
-activity indices such that the $Y_i$, $i\in\mathfrak a$, are pairwise
-disjoint and
+For a given $U$, let $\mathfrak F_m(U)$ consist of the finite sets
+$\mathfrak a$ of large-field activity labels whose exclusion supports
+$Y_i$ are pairwise disjoint and whose prescribed sets satisfy
 $\bigcup_{i\in\mathfrak a}I_i^{\rm bad}=\operatorname{Bad}_m(U)$.
-We call them the \emph{disjoint covering families} of the large-field sites (in combinatorics, exact covers). They do not select a
-preferred partition into connected components.
+We call them the \emph{disjoint covering families} of the large-field
+sites (in combinatorics, exact covers).
 
 \emph{Representation data} $\rho$ consist of $\beta$, a real constant
 $v_{\rm sc}$ per site, the localized terms and the large-field
@@ -686,13 +729,15 @@ The empty product is one. Because each $I_i^{\rm bad}$ is nonempty, if
 there are no large-field sites the only disjoint covering family is empty and the sum
 is one. Otherwise a single support may cover two regions, or two disjoint
 supports may cover them separately; both alternatives belong in the sum.
+Thus the cover need not be the partition into connected components.
 Representation data satisfying the definitions alone need not give a positive density.
 Positivity follows when a later construction proves that its density equals
 an exact block integral of a positive input.
 
 Fix an integer derivative order $q\ge2$, a nonnegative spatial exponent
 $\varpi$, a support exponent $\sigma>0$ (the exponent of the support weight), and the threshold $t_m$.
-For a localized term with base point $o_i$, use the seminorm
+For each localized term, use its domain $X_i$ and base point $o_i$ from
+the representation data and define the seminorm
 \begin{equation}
  \|E_i^{\rm reg}\|_m
  =\sup_{0\le k\le q}\ \sup_{U,A_1,\ldots,A_k}
@@ -702,7 +747,8 @@ For a localized term with base point $o_i$, use the seminorm
 where $U$ ranges over configurations that satisfy the regularity condition on $X_i$.
 Each $A_r$ is a Lie algebra valued link field satisfying, on each link $e$ with initial site $e^-$,
 $|(A_r)_e|_{\gLie}\le t_m(1+\operatorname{dist}(e^-,o_i))^\varpi$.
-The left derivatives are those of Section~\ref{ch02:bounds}. The required
+As in Section~\ref{ch02:bounds}, $D_A^L$ differentiates at $s=0$ along
+$U_e\mapsto\exp(sA_e)U_e$. The required
 differentiability includes existence and uniform bounds at the boundary of the
 domain defined by the regularity condition, interpreted through the local expression $E_i^{\rm reg}$ itself;
 no derivative of $h_{X_i}$ is included.
@@ -730,14 +776,16 @@ requires a bound for the number of possible base points; it is not a harmless
 notational change. Likewise, replacing $Y_i$ by its dependence set
 changes the weight and requires a geometric estimate.
 
-Finite weighted sums ensure that \eqref{ch04:effective-density} is
-well-defined at fixed volume. Indeed
+Finite weighted sums ensure that both factors in \eqref{ch04:effective-density}
+are well-defined at fixed volume. Indeed
 \[
  \sum_i\|E_i^{\rm reg}\|_m\le|\Lambda|\mathcal E_m,\qquad
  \sum_i\sup|K_i^{\rm lf}|\le|\Lambda|\mathcal K_m,
 \]
-and the absolute sum over all finite subfamilies is at most
-$\prod_i(1+k_i)\le\exp(|\Lambda|\mathcal K_m)$.
+where the first bound controls the masked terms in $V_\rho$ by the case
+$k=0$ of \eqref{ch04:local-seminorm}. Each $Y_i$ contains a site, so
+$\sum_i k_i\le|\Lambda|\mathcal K_m$ as well. The absolute sum of the products
+over all finite subfamilies is at most $\prod_i(1+k_i)\le\exp(|\Lambda|\mathcal K_m)$.
 Restricting to disjoint covering families only lowers this bound. The estimate
 is a finite-volume convergence statement, not a uniform bound on the
 entire partition function.
