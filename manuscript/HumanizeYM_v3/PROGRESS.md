@@ -1,6 +1,6 @@
 # Progress and review record
 
-Updated 2 December 2026. The draft is **314 pages**, with all nineteen chapters, the generalized free-field example in Appendix A, eleven figures, a notation index and 45 cited references. Theorem 19.1 lists the hypotheses used to assemble the Wilson family. Each of the 33 marginal comments by Massimiliano Gubinelli now has an adjacent response describing the revision or the remaining mathematical question.
+Updated 2 December 2026. The draft is **315 pages**, with all nineteen chapters, the generalized free-field example in Appendix A, eleven figures, a notation index and 45 cited references. Theorem 19.1 lists the hypotheses used to assemble the Wilson family. Each of the 33 marginal comments by Massimiliano Gubinelli now has an adjacent response describing the revision or the remaining mathematical question.
 
 ## Delivered files
 
