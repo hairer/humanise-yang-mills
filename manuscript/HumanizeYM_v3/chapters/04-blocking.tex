@@ -19,9 +19,13 @@ the scales with indices $m+1$ and $m$. In this chapter we examine a single step
 $m+1\to m$; unlike in~\cite{Balaban1984Propagators}, a step is not followed by a rescaling to the unit lattice. Write $L=L_m$, fix a positive integer \emph{smoothing order} $j$ (the number of convolution factors in the averaging weight $w^{\rm av}$ of Section~\ref{ch04:kernel-section}),
 and set $R=(j+3)L$. Fine links $U$ live on $\Lambda_{R_pD_{m+1}}$ and coarse
 links $V$ on $\Lambda_{R_pD_m}$. Patches are first described on the infinite
-lattice $\ZZ^4$ and then placed periodically. The constants and path coefficients
-introduced here are inputs; their simultaneous choice along a renormalization-group trajectory
-will require the later estimates.
+lattice $\ZZ^4$ and then placed periodically. Write $d_\infty$ for maximum
+distance in the lattice units of the scale in question, using periodic
+distance on a torus. For a set $X$, write
+$N_r(X)=\{y:\inf_{x\in X}d_\infty(x,y)\le r\}$ and
+$N_r(x)=N_r(\{x\})$. The latter is the centered cube of radius $r$.
+We specify the constants and path coefficients for one step. The later
+estimates will allow us to choose them along a renormalization-group trajectory.
 
 \section{Local gauge transformations and a symmetric choice}
 \label{ch04:frames}
@@ -37,10 +41,13 @@ The use of gauge-covariant averages in a renormalization transformation belongs 
 Ba\l{}aban's renormalization-group method~\cite{Balaban1987RG}; the precise
 branch rules below are part of the present construction.
 
-Let $\mathbb B_R=\{-R,\ldots,R\}^4$. For a permutation $o$ of the four
-coordinate directions, denote by $T_U(x\to y;o)$ the contour variable along the
-contour which changes coordinates in order $o$. For an initial point $z\in\mathbb B_R$,
-put
+Let $\mathbb B_R=\{-R,\ldots,R\}^4$. Write $\mathrm{Ord}_4$ for the set of
+the $4!=24$ orderings of the canonical unit vectors $e_1,e_2,e_3,e_4$.
+For $x,y\in\mathbb B_R$ and $o=(e_{\mu_1},\ldots,e_{\mu_4})\in\mathrm{Ord}_4$,
+the contour from $x$ to $y$ first changes coordinate $\mu_1$ from
+$x_{\mu_1}$ to $y_{\mu_1}$ in unit steps, then changes coordinate $\mu_2$,
+and so on. Denote its contour variable by $T_U(x\to y;o)$. For an initial
+point $z\in\mathbb B_R$, put
 \begin{equation}
  g_x^{z,o}=T_U(z\to x;o),\qquad
  h_x^{z,o}=(g_0^{z,o})^{-1}g_x^{z,o}.
@@ -53,24 +60,25 @@ Their distances from the identity are unchanged if the normalized transformation
 since that change conjugates every transformed link by the same matrix.
 
 A symmetric choice is possible if all relevant holonomies are close to the identity.
-For $x,y\in\mathbb B_R$ and orders $o,o_0$, define the holonomy based at the
-patch center by
+For $x,y\in\mathbb B_R$, choose any two orderings $o,\bar o\in\mathrm{Ord}_4$.
+Use $\bar o$ for both contours from the patch center and $o$ for the
+contour from $x$ to $y$. The resulting holonomy based at the patch center is
 \[
- \mathcal T_{xy;o}^{o_0}
-   =g_x^{0,o_0}T_U(x\to y;o)(g_y^{0,o_0})^{-1}.
+ \mathcal T_{xy;o}^{\bar o}
+   =g_x^{0,\bar o}T_U(x\to y;o)(g_y^{0,\bar o})^{-1}.
 \]
 Gauge transformations conjugate this holonomy, preserving its distance from the identity. Fix a small constant $\delta_{\rm fr}>0$.
-If $\|\mathcal T_{xy;o}^{o_0}-1\|_G<\delta_{\rm fr}$ for every
-$x,y\in\mathbb B_R$ and every $o,o_0\in S_4$, use the
+If $\|\mathcal T_{xy;o}^{\bar o}-1\|_G<\delta_{\rm fr}$ for every
+$x,y\in\mathbb B_R$ and every $o,\bar o\in\mathrm{Ord}_4$, use the
 normalized minimizer, with $h_0=1$, of
 \begin{equation}
  \mathcal E_U(h)=\frac1{48|\mathbb B_R|^2}
-   \sum_{x,y\in\mathbb B_R}\sum_{o\in S_4}
+   \sum_{x,y\in\mathbb B_R}\sum_{o\in\mathrm{Ord}_4}
        \bigl\|h_xT_U(x\to y;o)-h_y\bigr\|_G^2.
  \label{ch04:frame-energy}
 \end{equation}
-The condition that all these distances be strictly below $\delta_{\rm fr}$, the \emph{loop condition}, includes every order $o_0$, so it does not privilege a preliminary
-axial gauge.
+We call this uniform bound the \emph{loop condition}. It tests every
+choice of the ordering $\bar o$ for the preliminary axial gauge.
 
 If the loop condition fails, use axial gauge transformations. Fix $a_{\rm ax}\ge16$ and call a pair
 $(z,o)$ eligible when
@@ -80,9 +88,9 @@ $(z,o)$ eligible when
       \sum_{\square\text{ internal to }\mathbb B_R}\|U_\square-1\|_G.
  \label{ch04:axial-eligible}
 \end{equation}
-Choose one pair $(z,o)\in\mathbb B_R\times S_4$ uniformly among all
-eligible pairs. Use this same initial point and order throughout the patch:
-the gauge at each $x\in\mathbb B_R$ is given by $h_x^{z,o}$ in
+Choose one pair $(z,o)\in\mathbb B_R\times\mathrm{Ord}_4$ uniformly among all
+eligible pairs. With this same initial point and ordering throughout the
+patch, the gauge at each $x\in\mathbb B_R$ is given by $h_x^{z,o}$ in
 \eqref{ch04:axial-frame}. The coordinate paths from $z$ form a spanning
 tree, and in this gauge every link of that tree is the identity. On the minimizing branch give all
 pairs the same uniform probability weight, but let each pair specify the same minimizing
@@ -97,7 +105,7 @@ Its uniformity in the size of the patch is essential.
 There is a $\delta_{\rm fr}>0$, depending only on the matrix group, for
 which the minimizer of \eqref{ch04:frame-energy} with $h_0=1$ is unique
 whenever the loop condition holds. For every configuration and every fixed
-coordinate order, at least one initial point satisfies \eqref{ch04:axial-eligible}
+ordering $o\in\mathrm{Ord}_4$, at least one initial point satisfies \eqref{ch04:axial-eligible}
 with $a_{\rm ax}=16$. These constants do not depend on $R$.
 \end{lemma}
 \begin{proof}
@@ -114,11 +122,13 @@ Lie algebra. Hence on a sufficiently small convex ball about $1$,
 This is the mean-value estimate for $D\pi-\Pi_{\gLie}$, not a new
 projection theorem.
 
-Fix $o_0\in S_4$ and use the axial gauge with initial point at the origin, with this
-coordinate order. In this gauge the contour variable from $x$ to $y$ in order
-$o$ is $\mathcal T_{xy;o}^{o_0}$. On the minimizing branch the loop condition
-gives $\|\mathcal T_{xy;o}^{o_0}-1\|_G<\delta_{\rm fr}$.
-Reversing a contour inverts its contour variable and permutes the coordinate orders.
+Fix an ordering $\bar o\in\mathrm{Ord}_4$ for the axial gauge based at the
+origin. In this gauge the contour from $x$ to $y$ with ordering $o$ has
+contour variable $\mathcal T_{xy;o}^{\bar o}$. On the minimizing branch the
+loop condition gives $\|\mathcal T_{xy;o}^{\bar o}-1\|_G<\delta_{\rm fr}$.
+Reversing the contour inverts its contour variable and reads the list $o$
+backwards. Reversal is a bijection of $\mathrm{Ord}_4$, so each reversed
+contour occurs with the same weight in the average.
 A minimizer exists by compactness. Common left multiplication leaves the
 energy invariant, so minimization with the normalization $h_0=1$ also gives
 an unconstrained minimizer after allowing that common multiplier.
@@ -131,7 +141,7 @@ so that $1$ is nearest to their centroid $\bar h=|\mathbb B_R|^{-1}\sum_{x\in\ma
 Then $\|\bar h-1\|_G\le2\delta_{\rm fr}$. For each fixed $x$, minimization over the value at that point shows
 that $h_x$ is nearest to
 \[
- F_x(h)=\frac{1}{24|\mathbb B_R|}\sum_{y\in\mathbb B_R}\sum_{o\in S_4}h_y(\mathcal T_{xy;o}^{o_0})^{-1}.
+ F_x(h)=\frac{1}{24|\mathbb B_R|}\sum_{y\in\mathbb B_R}\sum_{o\in\mathrm{Ord}_4}h_y(\mathcal T_{xy;o}^{\bar o})^{-1}.
 \]
 Indeed, when varying $h_x$ to $v$, retaining the old $h_x$ in the
 diagonal term $y=x$ adds a nonnegative multiple of $\|v-h_x\|_G^2$,
@@ -160,9 +170,10 @@ For the axial gauge transformations, apply the usual plaquette telescoping
 argument to a rectangular slice $X$ with $r$ varying coordinates. Write
 $\Sigma_{\rm link}(X,U)$ and $\Sigma_{\rm plaq}(X,U)$ for the sums of
 $\|U_e-1\|_G$ over its internal positive links and
-$\|U_\square-1\|_G$ over its internal plaquettes, respectively. Choose a
-hyperplane $X_0$ of the slice perpendicular to the last coordinate whose internal plaquette sum
-is no greater than the average over such hyperplanes. Use the axial construction on
+$\|U_\square-1\|_G$ over its internal plaquettes, respectively. Among the
+hyperplanes of the slice perpendicular to the last remaining direction in
+the ordering $o$, choose $X_0$ with internal plaquette sum no greater
+than the average over those hyperplanes. Use the axial construction on
 that hyperplane, then extend it along the last coordinate, setting those links
 to one. Every remaining link differs from its translate, along the last coordinate, in the
 chosen hyperplane by a product of intervening plaquettes. By the triangle
@@ -174,8 +185,8 @@ inequality and unitary invariance of $\|\cdot\|_G$, with $n=2R+1$ we obtain
 \]
 Induction with the bound $4rn\Sigma_{\rm plaq}(X,U)$ closes because
 $n\Sigma_{\rm plaq}(X_0,U)\le\Sigma_{\rm plaq}(X,U)$.
-The construction follows the prescribed coordinate order; the chosen
-hyperplanes of the successive slices, one in each dimension, specify an initial point. At $r=4$ the bound is \eqref{ch04:axial-eligible}
+The successive slices remove the directions from last to first in $o$.
+Their chosen hyperplanes specify the initial point. At $r=4$ the bound is \eqref{ch04:axial-eligible}
 with constant $16$.
 \end{proof}
 
@@ -240,6 +251,11 @@ made first, followed by conditionally independent choices for the averaging oper
  \lambda(U,\alpha)\ge0,\qquad \sum_\alpha\lambda(U,\alpha)=1.
  \label{ch04:tag-law}
 \end{equation}
+The set $\mathcal A$ of possible indices includes all redundant choices.
+Relative to the uniform measure on $\mathcal A$, the density of the
+auxiliary choices is $|\mathcal A|\lambda(U,\alpha)$. Locally the
+corresponding density is the number of choices at that site or edge
+times its conditional probability. It equals one on a minimizing branch.
 Lemma~\ref{ch04:frame-lemma} supplies an eligible pair whenever it is needed.
 
 Fix the \emph{penalty parameter} $b>0$ of the block kernel.\martin{Apparently $b$ will be fixed throughout and could just be
@@ -316,8 +332,10 @@ of Haar measure, then sum \eqref{ch04:tag-law}. Fubini gives
 \eqref{ch04:exact-integral}, with absolute integrability following from
 the same computation applied to $|f|$.
 For covariance, gauge transformations conjugate the holonomies of the loop conditions and
-transform the endpoints of \eqref{ch04:connector}; signed lattice
-isometries permute initial points, orders and offsets and invert reversed links.
+transform the endpoints of \eqref{ch04:connector}. A signed coordinate
+symmetry sends each entry of an ordering to the positive unit vector on
+its image axis. It transports initial points and offsets and inverts links
+whose orientations it reverses.
 The objective functions and eligibility conditions are unchanged. Uniqueness
 on the minimizing branches, and reindexing of the finite alternatives,
 then give the stated covariance of the kernel.
@@ -372,7 +390,7 @@ The constant $C_j$ is independent of $L$ and $s$.
 \label{ch04:minimizing-frame-bound}
 Let $U$ be a link field on a finite lattice box $X$, and let $h$ minimize
 the objective \eqref{ch04:frame-energy} on $X$. Take uniform averages
-over the indicated sites $x,z\in X$ and coordinate orders $o\in S_4$.
+over the indicated sites $x,z\in X$ and all orderings $o\in\mathrm{Ord}_4$.
 There exists $c\in G$ such that
 \begin{equation}
  \operatorname{av}_x\|h_x-c\|_G
@@ -417,14 +435,15 @@ positive links by
  E_X(U)=\sum_{\mu=1}^4\ \sum_{\substack{x\in X\\x+e_\mu\in X}}
                        \|U(x,\mu)-1\|_G .
 \]
-For each coordinate order $o$ we have
+For each ordering $o\in\mathrm{Ord}_4$ we have
 \[
  \sum_{x,z\in X}\|T_U(x\to z;o)-1\|_G\le N\ell E_X(U).
 \]
 Indeed, choose $x,z$ independently and uniformly in $X$. On the
 segment in direction $\mu$, the other three coordinates are uniform on
-the $\ell^3$ transverse sites. Each is taken from $x$ or $z$ according
-to the order $o$. The triangle inequality bounds the segment distance by
+the $\ell^3$ transverse sites. A coordinate comes from $z$ if its unit
+vector precedes $e_\mu$ in the ordering $o$, and from $x$ if it follows.
+The triangle inequality bounds the segment distance by
 the sum of link distances along its entire coordinate line. Its expectation
 is therefore at most $\ell^{-3}$ times the sum over all positive
 $\mu$-links in $X$. Sum over $\mu$ and multiply by $N^2$.
@@ -728,9 +747,14 @@ entire partition function.
 
 The preceding representation data describe possible densities; their smallness
 conditions will describe the inputs of a one-step theorem. There are
-additional normalization conditions. On a nonwrapping localization domain\mgubi{Issue 10: ``nonwrapping'' is used in several chapters and never defined. In the sources: $10\,\mathrm{dist}(x,o)<n$ for all $x$ in the support, $n$ the period; Chapter 17 uses the factor $10$.}\martin{Wouldn't anything that ever appears in the construction
-be `non-wrapping' for a fine enough grid anyway?}, choose
-centered coordinate lifts $\xi_{o_i}(y)$. For every pair of affine link
+additional normalization conditions. On a torus of period $n$ in lattice
+units, a localization domain $X$ with base point $o$ is \emph{nonwrapping}
+if $10\,d_\infty(y,o)<n$ for every $y\in X$, where $d_\infty$ is
+periodic maximum distance. Every fixed lattice stencil eventually satisfies
+this condition as $n$ grows. At a finite step the polymer expansion
+also sums over supports of unbounded covering number.\mgubi{Issue 10: ``nonwrapping'' is used in several chapters and never defined. In the sources: $10\,\mathrm{dist}(x,o)<n$ for all $x$ in the support, $n$ the period; Chapter 17 uses the factor $10$.}\astra{Defined the period-dependent bound and explained where wrapping supports occur.}\martin{Wouldn't anything that ever appears in the construction
+be `non-wrapping' for a fine enough grid anyway?}
+For a nonwrapping $X_i$, choose the unique centered coordinate lifts $\xi_{o_i}(y)$. For every pair of affine link
 fields of the form
 \[
  A_{(y,\mu)}=u_\mu+\sum_\nu\xi_{o_i}(y)^\nu v_{\mu\nu},
