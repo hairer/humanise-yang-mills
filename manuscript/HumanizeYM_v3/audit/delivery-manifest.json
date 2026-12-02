@@ -1,7 +1,7 @@
 {
-  "pages": 314,
+  "pages": 315,
   "cited_references": 45,
-  "pdf_sha256": "a4ec2a1a7a4c940b75b223a5968b0830c5c9149c878affadc9a9f269622c996d",
+  "pdf_sha256": "1c655a67e34c1c7e5da6ed722eeec3c0cdda8c4e11771ce7a169e2c99d767703",
   "sources": {
     "monograph.tex": "94c35f84f656020ec6bc3af2394f794ff12dda086c2ff5b529c36b0f4a3fce41",
     "preamble.tex": "f7209a56016068a42eac177da8bc2509b0dcee939083d2e24214f5633837e393",
@@ -12,7 +12,7 @@
     "chapters/02-equation-section.tex": "65802632b2863400c9f0c2462aca576ca3679178debffafdd771dac0ee8b6578",
     "chapters/02-observables.tex": "ae5bc92995d98b9d9632cee96bb9aaed382e87798ac444fdf9c90189b1966d30",
     "chapters/03-maxwell.tex": "64afceac13cf1201c936984cad56aac744e96620d87b8ffc3ad3c99ed4e63bbf",
-    "chapters/04-blocking.tex": "5014f434b38caae7b1b8b0e1a8c6dca26b554b0703a408c70f1c1053f10f18f2",
+    "chapters/04-blocking.tex": "ecd9e331408900cb11a1e62a85702f765be7387199ee9e79639675fa987ea26a",
     "chapters/05-gaussian.tex": "78b2ecdaf862993bbf2c23eb42e71f9ddeb21cea44ea33689536adbd5eb2f9a1",
     "chapters/06-large-fields.tex": "61022899208316eab1928a1ac9dc30f5b9e1c6af724fa886873e89414ce55d79",
     "chapters/07-matching.tex": "5908769f21a1ee31804a2b33be97c7655aa5b9acca145b41a67caf1f61974a12",
@@ -58,5 +58,5 @@
     "margincomment.sty": "8daa3f93c547e4843ab6bb4e721593eeff89d21bc0f2c181628cb055ab912555",
     "chapters/appendix-generalized-free-field.tex": "27578c9d5b4c032c075ce93258203cef35e77d3228f78bc1a48f44401d71a0eb"
   },
-  "review": "Verified that each of the 33 original margin comments is followed by its response in the source and that each pair appears on the same PDF page. All 1,471 explicit cross-references resolve across 704 labels. Inspected the rendering of the ordering notation in Section 4.1 and checked its use in equation (5.23)."
+  "review": "Verified that each of the 33 original margin comments is followed by its response in the source and that each pair appears on the same PDF page. All 1,479 explicit cross-references resolve across 704 labels. Inspected the rendering of the ordering notation in Section 4.1 and checked its use in equation (5.23)."
 }
